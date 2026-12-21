@@ -1,0 +1,6 @@
+faster-whisper==1.2.1
+av==16.0.1
+psutil==7.2.2
+ctranslate2==4.9.2
+nvidia-cublas-cu12==12.9.2.10
+nvidia-cudnn-cu12==9.7.1.26

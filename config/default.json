@@ -1,0 +1,24 @@
+{
+  "model": "large-v3",
+  "device": "cuda",
+  "compute_type": "int8_float16",
+  "language": "id",
+  "task": "transcribe",
+  "beam_size": 5,
+  "temperature": 0.0,
+  "word_timestamps": true,
+  "vad_filter": true,
+  "vad_parameters": {
+    "threshold": 0.35,
+    "min_silence_duration_ms": 1000,
+    "speech_pad_ms": 400
+  },
+  "condition_on_previous_text": false,
+  "preprocessing": "none",
+  "second_pass": false,
+  "max_second_pass_segments": 20,
+  "second_pass_beam_size": 8,
+  "second_pass_preprocessing": "none",
+  "vocabulary_file": null,
+  "quality_thresholds": {}
+}
